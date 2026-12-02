@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T09:54:23Z",
+  "generatedAt": "2026-12-02T22:10:08Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -52,16 +52,16 @@
         "name": "Start-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-01T12:01:00Z",
-        "lastEnded": "2026-12-01T12:03:14Z"
+        "lastStarted": "2026-12-02T12:01:22Z",
+        "lastEnded": "2026-12-02T12:03:40Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Start-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-01T12:00:54Z",
-        "lastEnded": "2026-12-01T12:03:10Z"
+        "lastStarted": "2026-12-02T12:00:59Z",
+        "lastEnded": "2026-12-02T12:03:20Z"
       },
       {
         "account": "FR-MAIA-Automation",
@@ -85,7 +85,7 @@
     "protectedVMs": 29,
     "healthy": 29,
     "failed": 0,
-    "outsideRpo": 11,
+    "outsideRpo": 13,
     "policies": [
       {
         "name": "Backupolicy-redmine",
@@ -423,21 +423,6 @@
         "healthy": true
       },
       {
-        "vm": "Webserver-Ar-Dev",
-        "resourceGroup": "websrv-dev-app-greenpeace-arg",
-        "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-        "lastBackupStatus": "Completed",
-        "lastBackupTime": "2026-11-30T04:21:57Z",
-        "healthStatus": "Passed",
-        "protectionStatus": "Healthy",
-        "policy": "BkpPolicy-lwaxtjjf",
-        "frequency": "Cada 7 dias",
-        "retentionDays": 28.0,
-        "rpoThresholdDays": 10.5,
-        "stale": false,
-        "healthy": true
-      },
-      {
         "vm": "greenpos-colombia-srv",
         "resourceGroup": "greenpos_colombia",
         "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
@@ -449,7 +434,7 @@
         "frequency": "Diario",
         "retentionDays": 31.0,
         "rpoThresholdDays": 1.5,
-        "stale": false,
+        "stale": true,
         "healthy": true
       },
       {
@@ -464,21 +449,21 @@
         "frequency": "Diario",
         "retentionDays": 62.0,
         "rpoThresholdDays": 1.5,
-        "stale": false,
+        "stale": true,
         "healthy": true
       },
       {
-        "vm": "integracion-payu-colombia-srv",
-        "resourceGroup": "integracion_payu_colombia",
+        "vm": "Webserver-Ar-Dev",
+        "resourceGroup": "websrv-dev-app-greenpeace-arg",
         "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
         "lastBackupStatus": "Completed",
-        "lastBackupTime": "2026-12-01T11:01:56Z",
+        "lastBackupTime": "2026-11-30T04:21:57Z",
         "healthStatus": "Passed",
         "protectionStatus": "Healthy",
-        "policy": "BkpPolicy-colombiapayu",
-        "frequency": "Diario",
-        "retentionDays": 62.0,
-        "rpoThresholdDays": 1.5,
+        "policy": "BkpPolicy-lwaxtjjf",
+        "frequency": "Cada 7 dias",
+        "retentionDays": 28.0,
+        "rpoThresholdDays": 10.5,
         "stale": false,
         "healthy": true
       },
@@ -686,6 +671,21 @@
         "healthStatus": "Passed",
         "protectionStatus": "Healthy",
         "policy": "BKPPolicy-losbroncesintegrado",
+        "frequency": "Diario",
+        "retentionDays": 62.0,
+        "rpoThresholdDays": 1.5,
+        "stale": false,
+        "healthy": true
+      },
+      {
+        "vm": "integracion-payu-colombia-srv",
+        "resourceGroup": "integracion_payu_colombia",
+        "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+        "lastBackupStatus": "Completed",
+        "lastBackupTime": "2026-12-02T11:09:27Z",
+        "healthStatus": "Passed",
+        "protectionStatus": "Healthy",
+        "policy": "BkpPolicy-colombiapayu",
         "frequency": "Diario",
         "retentionDays": 62.0,
         "rpoThresholdDays": 1.5,

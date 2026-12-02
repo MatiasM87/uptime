@@ -1,6 +1,6 @@
 # Azure VM Updates
 
-Generated: 2026-12-02 09:54:53 UTC
+Generated: 2026-12-02 22:10:46 UTC
 
 Source: Azure Resource Graph patchassessmentresources. This report is read-only: it does not install patches and does not reboot VMs.
 
@@ -15,10 +15,10 @@ Source: Azure Resource Graph patchassessmentresources. This report is read-only:
 | Assessment warnings/errors | 12 |
 | Assessment not succeeded | 2 |
 | VMs with Ubuntu ESM required patches | 10 |
-| Costo mensual AZ acumulado | USD 47.30 |
-| Total security updates | 1150 |
+| Costo mensual AZ acumulado | USD 65.15 |
+| Total security updates | 1154 |
 | Total critical updates | 0 |
-| Total pending patches listed | 1183 |
+| Total pending patches listed | 1187 |
 
 ## Automation and backups
 
@@ -29,7 +29,7 @@ Source: Azure Resource Graph patchassessmentresources. This report is read-only:
 | Runbooks whose latest job failed | 3 |
 | Protected VMs | 29 |
 | Backups reported healthy by Azure | 29 |
-| Backups outside their RPO threshold | 11 |
+| Backups outside their RPO threshold | 13 |
 
 ## VM Detail
 
@@ -37,22 +37,22 @@ Source: Azure Resource Graph patchassessmentresources. This report is read-only:
 | --- | --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- |
 | WebSrv-AppCoupon-srv | Linux | assessment_warning | 289 | 0 | 80 | 228 | False | 2026-12-02T05:37:44Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | Webserver-Ar-Dev | Linux | assessment_warning | 232 | 0 | 0 | 232 | False | 2026-12-02T01:15:05Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
-| snipe-inventario-srv | Linux | assessment_warning | 190 | 0 | 0 | 190 | False | 2026-12-01T10:32:47Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
+| snipe-inventario-srv | Linux | assessment_warning | 190 | 0 | 0 | 190 | False | 2026-12-02T10:34:04Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | Greenpos-Chile-srv | Linux | assessment_warning | 180 | 0 | 0 | 180 | False | 2026-12-02T02:55:00Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
-| FGARGv2 | Linux | assessment_warning | 176 | 0 | 0 | 176 | False | 2026-12-02T02:56:24Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
-| middleware-integracion-prod-srv | Linux | updates_pending | 30 | 0 | 11 | 0 | False | 2026-12-01T18:52:59Z |  |
-| middleware-integracion-srv | Linux | updates_pending | 27 | 0 | 11 | 0 | False | 2026-12-01T08:17:32Z |  |
-| migracion-hubspotmagma-srv | Linux | assessment_warning | 12 | 0 | 0 | 10 | False | 2026-12-01T07:09:44Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
+| FGARGv2 | Linux | assessment_warning | 176 | 0 | 0 | 176 | False | 2026-12-02T13:58:18Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
+| middleware-integracion-prod-srv | Linux | updates_pending | 30 | 0 | 11 | 0 | False | 2026-12-02T17:00:24Z |  |
+| middleware-integracion-srv | Linux | updates_pending | 29 | 0 | 11 | 0 | False | 2026-12-02T06:27:28Z |  |
+| migracion-hubspotmagma-srv | Linux | assessment_warning | 14 | 0 | 0 | 10 | False | 2026-12-02T05:18:37Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | salvemoslosglaciares-srv | Linux | assessment_warning | 10 | 0 | 0 | 10 | False | 2026-12-02T03:59:42Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | forms-magma-api-srv | Linux | assessment_warning | 2 | 0 | 0 | 2 | False | 2026-12-02T04:53:36Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | Monitores-Grafana-srv | Linux | assessment_warning | 1 | 0 | 0 | 1 | False | 2026-12-02T02:59:10Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | snipeit-prod-srv | Linux | assessment_warning | 1 | 0 | 0 | 1 | False | 2026-12-02T05:01:14Z | 1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
-| devapp-greenpeace-cl-srv | Linux | assessment_attention | 0 | 0 | 0 | 0 | False | 2026-12-02T04:05:00Z | 2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
-| UniFi-Controller-VM | Linux | assessment_attention | 0 | 0 | 0 | 0 | False | 2026-12-01T03:01:00Z | 2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
+| devapp-greenpeace-cl-srv | Linux | assessment_attention | 0 | 0 | 0 | 0 | False | 2026-12-02T18:15:10Z | 2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
+| UniFi-Controller-VM | Linux | assessment_attention | 0 | 0 | 0 | 0 | False | 2026-12-02T18:11:51Z | 2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Mi... |
 | ADDI-2024-srv | Windows | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T02:53:17Z |  |
 | datagpfr | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T03:52:36Z |  |
 | Dominga-HDD-VM | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T09:08:24Z |  |
-| FGARG-v2-2024 | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T04:56:00Z |  |
+| FGARG-v2-2024 | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T16:02:18Z |  |
 | greenpos-colombia-srv | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T03:54:44Z |  |
 | middleware-gui-srv | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T03:57:08Z |  |
 | middleware-staging | Linux | ok | 0 | 0 | 0 | 0 | False | 2026-12-02T04:58:59Z |  |
