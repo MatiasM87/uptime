@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T14:16:32Z",
+  "generatedAt": "2026-12-04T01:33:31Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -68,16 +68,16 @@
         "name": "Stop-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-02T23:01:05Z",
-        "lastEnded": "2026-12-02T23:02:11Z"
+        "lastStarted": "2026-12-03T23:01:32Z",
+        "lastEnded": "2026-12-03T23:02:40Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Stop-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-02T23:02:16Z",
-        "lastEnded": "2026-12-02T23:04:00Z"
+        "lastStarted": "2026-12-03T23:02:25Z",
+        "lastEnded": "2026-12-03T23:03:32Z"
       }
     ]
   },
