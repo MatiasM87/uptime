@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T14:54:14Z",
+  "generatedAt": "2026-12-11T05:04:25Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -28,8 +28,8 @@
         "name": "Patch-GP-VMs-Batch1",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-10T03:15:54Z",
-        "lastEnded": "2026-12-10T03:15:54Z"
+        "lastStarted": "2026-12-11T03:18:59Z",
+        "lastEnded": "2026-12-11T03:18:59Z"
       },
       {
         "account": "FR-MAIA-Automation",
@@ -68,8 +68,8 @@
         "name": "Stop-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-09T23:01:05Z",
-        "lastEnded": "2026-12-09T23:02:42Z"
+        "lastStarted": "2026-12-10T23:01:51Z",
+        "lastEnded": "2026-12-10T23:03:05Z"
       },
       {
         "account": "FR-MAIA-Automation",
