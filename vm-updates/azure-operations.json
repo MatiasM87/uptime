@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:54:19Z",
+  "generatedAt": "2026-12-12T04:54:46Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -68,8 +68,8 @@
         "name": "Stop-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-10T23:01:51Z",
-        "lastEnded": "2026-12-10T23:03:05Z"
+        "lastStarted": "2026-12-11T23:01:16Z",
+        "lastEnded": "2026-12-11T23:02:53Z"
       },
       {
         "account": "FR-MAIA-Automation",
