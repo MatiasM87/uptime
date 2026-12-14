@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-13T13:57:25Z",
+  "generatedAt": "2026-12-14T03:00:47Z",
   "totalEndpoints": 94,
-  "connectedEndpoints": 12,
-  "disconnectedEndpoints": 82,
-  "rebootPending": 17,
+  "connectedEndpoints": 7,
+  "disconnectedEndpoints": 87,
+  "rebootPending": 14,
   "endpointsWithCriticalUpdates": 24,
   "criticalMissingUpdates": 67,
   "windowsEndpoints": 88,
