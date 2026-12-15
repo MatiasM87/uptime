@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T09:16:17Z",
+  "generatedAt": "2026-12-15T19:54:02Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -52,16 +52,16 @@
         "name": "Start-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-14T12:01:00Z",
-        "lastEnded": "2026-12-14T12:02:46Z"
+        "lastStarted": "2026-12-15T12:01:18Z",
+        "lastEnded": "2026-12-15T12:03:37Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Start-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-14T12:00:53Z",
-        "lastEnded": "2026-12-14T12:01:20Z"
+        "lastStarted": "2026-12-15T12:01:01Z",
+        "lastEnded": "2026-12-15T12:01:23Z"
       },
       {
         "account": "FR-MAIA-Automation",
@@ -438,21 +438,6 @@
         "healthy": true
       },
       {
-        "vm": "integracion-payu-colombia-srv",
-        "resourceGroup": "integracion_payu_colombia",
-        "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-        "lastBackupStatus": "Completed",
-        "lastBackupTime": "2026-12-14T11:09:03Z",
-        "healthStatus": "Passed",
-        "protectionStatus": "Healthy",
-        "policy": "BkpPolicy-colombiapayu",
-        "frequency": "Diario",
-        "retentionDays": 62.0,
-        "rpoThresholdDays": 1.5,
-        "stale": false,
-        "healthy": true
-      },
-      {
         "vm": "snipeit-prod-srv",
         "resourceGroup": "snipeit-prod-rg",
         "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
@@ -686,6 +671,21 @@
         "healthStatus": "Passed",
         "protectionStatus": "Healthy",
         "policy": "BKPPolicy-losbroncesintegrado",
+        "frequency": "Diario",
+        "retentionDays": 62.0,
+        "rpoThresholdDays": 1.5,
+        "stale": false,
+        "healthy": true
+      },
+      {
+        "vm": "integracion-payu-colombia-srv",
+        "resourceGroup": "integracion_payu_colombia",
+        "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+        "lastBackupStatus": "Completed",
+        "lastBackupTime": "2026-12-15T11:09:27Z",
+        "healthStatus": "Passed",
+        "protectionStatus": "Healthy",
+        "policy": "BkpPolicy-colombiapayu",
         "frequency": "Diario",
         "retentionDays": 62.0,
         "rpoThresholdDays": 1.5,
