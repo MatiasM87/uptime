@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-16T11:59:08Z",
+  "generatedAt": "2026-12-16T20:40:35Z",
   "source": "Azure Resource Graph patchassessmentresources",
   "totalVMsWithAssessment": 22,
-  "ok": 7,
-  "updatesPending": 3,
+  "ok": 6,
+  "updatesPending": 4,
   "rebootPending": 0,
   "assessmentWarnings": 12,
   "assessmentAttention": 2,
   "esmRequiredVMs": 10,
-  "totalSecurity": 1336.0,
+  "totalSecurity": 1343.0,
   "totalCritical": 0.0,
-  "totalPendingPatches": 1345.0,
-  "monthlyAzureCost": 1062.75,
+  "totalPendingPatches": 1356.0,
+  "monthlyAzureCost": 1082.14,
   "monthlyAzureCostCurrency": "USD",
-  "monthlyAzureCostDisplay": "USD 1,062.75",
+  "monthlyAzureCostDisplay": "USD 1,082.14",
   "monthlyAzureCostScope": "MonthToDate ActualCost PreTaxCost across configured subscriptions",
   "monthlyAzureCostSubscriptions": [
     {
       "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
-      "cost": 56.7430696339958,
+      "cost": 58.0031250581913,
       "currency": "USD"
     },
     {
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "cost": 1006.00539514844,
+      "cost": 1024.13740195917,
       "currency": "USD"
     }
   ],
   "monthlyAzureCostWarnings": [],
   "operations": {
-    "generatedAt": "2026-12-16T11:58:29Z",
+    "generatedAt": "2026-12-16T20:40:10Z",
     "automation": {
       "accounts": 1,
       "publishedRunbooks": 9,
@@ -82,16 +82,16 @@
           "name": "Start-OpenVPN-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-15T12:01:18Z",
-          "lastEnded": "2026-12-15T12:03:37Z"
+          "lastStarted": "2026-12-16T12:01:19Z",
+          "lastEnded": "2026-12-16T12:03:34Z"
         },
         {
           "account": "FR-MAIA-Automation",
           "name": "Start-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-15T12:01:01Z",
-          "lastEnded": "2026-12-15T12:01:23Z"
+          "lastStarted": "2026-12-16T12:01:12Z",
+          "lastEnded": "2026-12-16T12:01:33Z"
         },
         {
           "account": "FR-MAIA-Automation",
@@ -745,12 +745,12 @@
       "pendingPatches": 300,
       "esmRequired": 239,
       "samplePatches": [
-        "xz-utils",
-        "libxml2",
-        "libgstreamer1.0-0",
-        "gpg-agent",
-        "libhtml-parser-perl",
-        "libc6"
+        "libapparmor1",
+        "libsoup2.4-1",
+        "linux-cloud-tools-common",
+        "libstdc++-9-dev",
+        "krb5-locales",
+        "sg3-utils-udev"
       ],
       "sampleClassifications": [
         "[\"Security-ESM\"]",
@@ -779,12 +779,12 @@
       "pendingPatches": 265,
       "esmRequired": 265,
       "samplePatches": [
-        "udisks2",
-        "dbus-user-session",
-        "perl",
-        "python3-oauthlib",
-        "libnginx-mod-stream",
-        "ca-certificates"
+        "tzdata",
+        "dpkg-dev",
+        "node-qs",
+        "libhtml-parser-perl",
+        "linux-libc-dev",
+        "node-ini"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/118.core.log",
@@ -805,23 +805,23 @@
       "patchMode": "Unknown",
       "rebootPending": false,
       "critical": 0,
-      "security": 215,
+      "security": 216,
       "other": 0,
-      "pendingPatches": 215,
-      "esmRequired": 215,
+      "pendingPatches": 216,
+      "esmRequired": 216,
       "samplePatches": [
-        "libsqlite3-0",
-        "locales",
-        "passwd",
-        "libsasl2-2",
-        "libblockdev-loop2",
-        "libklibc"
+        "libncursesw6",
+        "libparted-fs-resize0",
+        "libx11-6",
+        "libapt-pkg6.0",
+        "python3-requests",
+        "gnupg-l10n"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/29.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-15T10:32:13Z"
+      "lastModified": "2026-12-16T10:33:08Z"
     },
     {
       "vm": "Greenpos-Chile-srv",
@@ -841,12 +841,12 @@
       "pendingPatches": 204,
       "esmRequired": 204,
       "samplePatches": [
-        "locales",
-        "passwd",
-        "libsasl2-2",
-        "libblockdev-loop2",
-        "libklibc",
-        "libpam-runtime"
+        "libglib2.0-0",
+        "libgstreamer1.0-0",
+        "gpg-agent",
+        "patch",
+        "klibc-utils",
+        "curl"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/117.core.log",
@@ -872,12 +872,12 @@
       "pendingPatches": 200,
       "esmRequired": 200,
       "samplePatches": [
-        "git-man",
-        "libwbclient0",
-        "ntfs-3g",
-        "libpython3.8-minimal",
-        "libssh-4",
-        "gnupg-l10n"
+        "libglib2.0-0",
+        "openssh-client",
+        "libsodium23",
+        "sosreport",
+        "libnss-systemd",
+        "bzip2"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/560.core.log",
@@ -898,17 +898,17 @@
       "patchMode": "Unknown",
       "rebootPending": false,
       "critical": 0,
-      "security": 91,
-      "other": 18,
-      "pendingPatches": 109,
+      "security": 94,
+      "other": 22,
+      "pendingPatches": 116,
       "esmRequired": 0,
       "samplePatches": [
-        "git",
-        "dbus-user-session",
-        "binutils",
-        "libicu70",
-        "libpq5",
-        "linux-azure"
+        "libsasl2-modules",
+        "tar",
+        "libarchive13",
+        "tzdata",
+        "libtinfo6",
+        "perl"
       ],
       "sampleClassifications": [
         "[\"Security\"]",
@@ -917,7 +917,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
-      "lastModified": "2026-12-15T14:49:36Z"
+      "lastModified": "2026-12-16T12:56:57Z"
     },
     {
       "vm": "salvemoslosglaciares-srv",
@@ -937,16 +937,16 @@
       "pendingPatches": 16,
       "esmRequired": 11,
       "samplePatches": [
-        "libperl5.34",
-        "perl",
-        "wget",
-        "perl-base",
+        "libnode72",
+        "node-lodash-packages",
         "perl-modules-5.34",
-        "node-lodash-packages"
+        "perl-base",
+        "wget",
+        "perl"
       ],
       "sampleClassifications": [
-        "[\"Security\"]",
-        "[\"Security-ESM\"]"
+        "[\"Security-ESM\"]",
+        "[\"Security\"]"
       ],
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/577.core.log",
       "hasError": true,
@@ -971,11 +971,11 @@
       "pendingPatches": 11,
       "esmRequired": 11,
       "samplePatches": [
-        "nodejs-doc",
-        "libnode-dev",
-        "python3-pip",
-        "node-tough-cookie",
-        "node-tar",
+        "node-lodash-packages",
+        "libnode72",
+        "python3-pip-whl",
+        "node-ip",
+        "node-form-data",
         "nodejs"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
@@ -1002,11 +1002,11 @@
       "pendingPatches": 5,
       "esmRequired": 0,
       "samplePatches": [
-        "perl-modules-5.34",
-        "perl-base",
-        "wget",
+        "libperl5.34",
         "perl",
-        "libperl5.34"
+        "wget",
+        "perl-base",
+        "perl-modules-5.34"
       ],
       "sampleClassifications": "[\"Security\"]",
       "error": "0 error/s reported.",
@@ -1032,21 +1032,49 @@
       "pendingPatches": 16,
       "esmRequired": 0,
       "samplePatches": [
+        "nginx",
+        "tmux",
+        "docker-ce-rootless-extras",
         "dpkg",
         "patch",
-        "libbpf0",
-        "containerd.io",
-        "docker-compose-plugin",
-        "docker-ce-cli"
+        "libbpf0"
       ],
       "sampleClassifications": [
-        "[\"Security\"]",
-        "[\"Other\"]"
+        "[\"Other\"]",
+        "[\"Security\"]"
       ],
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
       "lastModified": "2026-12-15T23:39:05Z"
+    },
+    {
+      "vm": "greenpos-colombia-srv",
+      "resourceGroup": "greenpos_colombia",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Linux",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Pending",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 3,
+      "other": 0,
+      "pendingPatches": 3,
+      "esmRequired": 0,
+      "samplePatches": [
+        "libgd3",
+        "python3-setuptools",
+        "python3-pkg-resources"
+      ],
+      "sampleClassifications": "[\"Security\"]",
+      "error": "0 error/s reported.",
+      "hasError": false,
+      "health": "updates_pending",
+      "lastModified": "2026-12-16T14:57:12Z"
     },
     {
       "vm": "forms-magma-api-srv",
@@ -1066,8 +1094,8 @@
       "pendingPatches": 2,
       "esmRequired": 2,
       "samplePatches": [
-        "python3-pip",
-        "python3-pip-whl"
+        "python3-pip-whl",
+        "python3-pip"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/525.core.log",
@@ -1242,30 +1270,6 @@
       "hasError": false,
       "health": "ok",
       "lastModified": "2026-12-16T06:06:43Z"
-    },
-    {
-      "vm": "greenpos-colombia-srv",
-      "resourceGroup": "greenpos_colombia",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Linux",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Ready",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 0,
-      "other": 0,
-      "pendingPatches": 0,
-      "esmRequired": 0,
-      "samplePatches": null,
-      "sampleClassifications": null,
-      "error": "0 error/s reported.",
-      "hasError": false,
-      "health": "ok",
-      "lastModified": "2026-12-16T03:54:03Z"
     },
     {
       "vm": "middleware-gui-srv",
