@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T05:46:09Z",
+  "generatedAt": "2026-12-20T16:37:05Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -12,8 +12,8 @@
         "name": "Patch-GP-Middleware-Monthly",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-11-20T06:01:28Z",
-        "lastEnded": "2026-11-20T06:20:31Z"
+        "lastStarted": "2026-12-20T06:00:54Z",
+        "lastEnded": "2026-12-20T06:26:07Z"
       },
       {
         "account": "FR-MAIA-Automation",
