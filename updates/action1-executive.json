@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T06:32:39Z",
+  "generatedAt": "2026-12-21T20:40:07Z",
   "totalEndpoints": 94,
-  "connectedEndpoints": 6,
-  "disconnectedEndpoints": 88,
-  "rebootPending": 8,
-  "endpointsWithCriticalUpdates": 34,
-  "criticalMissingUpdates": 78,
+  "connectedEndpoints": 30,
+  "disconnectedEndpoints": 64,
+  "rebootPending": 7,
+  "endpointsWithCriticalUpdates": 28,
+  "criticalMissingUpdates": 73,
   "windowsEndpoints": 88,
   "macEndpoints": 6,
   "source": "Action1 endpoint inventory, update and vulnerability status"
