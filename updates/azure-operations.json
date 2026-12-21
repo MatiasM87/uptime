@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T16:37:05Z",
+  "generatedAt": "2026-12-21T06:32:39Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -36,16 +36,16 @@
         "name": "Patch-GP-VMs-Batch2",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-17T04:14:23Z",
-        "lastEnded": "2026-12-17T04:14:23Z"
+        "lastStarted": "2026-12-21T04:05:50Z",
+        "lastEnded": "2026-12-21T04:05:50Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Patch-GP-VMs-Batch3",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-17T05:38:25Z",
-        "lastEnded": "2026-12-17T05:38:25Z"
+        "lastStarted": "2026-12-21T05:30:20Z",
+        "lastEnded": "2026-12-21T05:30:20Z"
       },
       {
         "account": "FR-MAIA-Automation",
