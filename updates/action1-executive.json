@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T06:52:24Z",
+  "generatedAt": "2026-12-24T18:09:30Z",
   "totalEndpoints": 94,
-  "connectedEndpoints": 6,
-  "disconnectedEndpoints": 88,
+  "connectedEndpoints": 20,
+  "disconnectedEndpoints": 74,
   "rebootPending": 7,
   "endpointsWithCriticalUpdates": 24,
   "criticalMissingUpdates": 64,
