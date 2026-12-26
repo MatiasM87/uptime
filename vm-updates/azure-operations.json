@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-12-26T06:50:22Z",
+  "automation": {
+    "accounts": 1,
+    "publishedRunbooks": 9,
+    "completed": 5,
+    "failed": 3,
+    "notRun": 1,
+    "runbooks": [
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Patch-GP-Middleware-Monthly",
+        "state": "Published",
+        "lastStatus": "Completed",
+        "lastStarted": "2026-12-20T06:00:54Z",
+        "lastEnded": "2026-12-20T06:26:07Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Patch-GP-VMs",
+        "state": "Published",
+        "lastStatus": "NotRun",
+        "lastStarted": "",
+        "lastEnded": ""
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Patch-GP-VMs-Batch1",
+        "state": "Published",
+        "lastStatus": "Failed",
+        "lastStarted": "2026-12-25T03:06:17Z",
+        "lastEnded": "2026-12-25T03:06:17Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Patch-GP-VMs-Batch2",
+        "state": "Published",
+        "lastStatus": "Failed",
+        "lastStarted": "2026-12-24T04:24:38Z",
+        "lastEnded": "2026-12-24T04:24:38Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Patch-GP-VMs-Batch3",
+        "state": "Published",
+        "lastStatus": "Failed",
+        "lastStarted": "2026-12-24T05:55:39Z",
+        "lastEnded": "2026-12-24T05:55:39Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Start-OpenVPN-VM",
+        "state": "Published",
+        "lastStatus": "Completed",
+        "lastStarted": "2026-12-25T12:01:28Z",
+        "lastEnded": "2026-12-25T12:03:50Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Start-VM",
+        "state": "Published",
+        "lastStatus": "Completed",
+        "lastStarted": "2026-12-25T12:01:11Z",
+        "lastEnded": "2026-12-25T12:01:40Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Stop-OpenVPN-VM",
+        "state": "Published",
+        "lastStatus": "Completed",
+        "lastStarted": "2026-12-25T23:02:47Z",
+        "lastEnded": "2026-12-25T23:03:58Z"
+      },
+      {
+        "account": "FR-MAIA-Automation",
+        "name": "Stop-VM",
+        "state": "Published",
+        "lastStatus": "Completed",
+        "lastStarted": "2026-12-09T23:02:25Z",
+        "lastEnded": "2026-12-09T23:03:46Z"
+      }
+    ]
+  },
+  "backups": {
+    "protectedVMs": 0,
+    "healthy": 0,
+    "failed": 0,
+    "outsideRpo": 0,
+    "policies": [],
+    "items": []
+  },
+  "errors": [
+    "Backup status query failed: Exception calling \"AddDays\" with \"1\" argument(s): \"Value to add was out of range. (Parameter 'value')\""
+  ]
+}
