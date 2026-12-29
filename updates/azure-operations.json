@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:53:01Z",
+  "generatedAt": "2026-12-29T07:47:27Z",
   "automation": {
     "accounts": 1,
     "publishedRunbooks": 9,
@@ -28,24 +28,24 @@
         "name": "Patch-GP-VMs-Batch1",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-25T03:06:17Z",
-        "lastEnded": "2026-12-25T03:06:17Z"
+        "lastStarted": "2026-12-29T03:07:48Z",
+        "lastEnded": "2026-12-29T03:07:48Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Patch-GP-VMs-Batch2",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-28T04:04:41Z",
-        "lastEnded": "2026-12-28T04:04:41Z"
+        "lastStarted": "2026-12-29T04:06:11Z",
+        "lastEnded": "2026-12-29T04:06:11Z"
       },
       {
         "account": "FR-MAIA-Automation",
         "name": "Patch-GP-VMs-Batch3",
         "state": "Published",
         "lastStatus": "Failed",
-        "lastStarted": "2026-12-28T05:32:12Z",
-        "lastEnded": "2026-12-28T05:32:12Z"
+        "lastStarted": "2026-12-29T05:34:57Z",
+        "lastEnded": "2026-12-29T05:34:57Z"
       },
       {
         "account": "FR-MAIA-Automation",
@@ -68,8 +68,8 @@
         "name": "Stop-OpenVPN-VM",
         "state": "Published",
         "lastStatus": "Completed",
-        "lastStarted": "2026-12-25T23:02:47Z",
-        "lastEnded": "2026-12-25T23:03:58Z"
+        "lastStarted": "2026-12-28T23:00:51Z",
+        "lastEnded": "2026-12-28T23:01:53Z"
       },
       {
         "account": "FR-MAIA-Automation",

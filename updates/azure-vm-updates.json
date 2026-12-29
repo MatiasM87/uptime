@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-28T21:53:19Z",
+  "generatedAt": "2026-12-29T07:47:44Z",
   "source": "Azure Resource Graph patchassessmentresources",
   "totalVMsWithAssessment": 22,
-  "ok": 6,
-  "updatesPending": 4,
+  "ok": 8,
+  "updatesPending": 2,
   "rebootPending": 0,
   "assessmentWarnings": 12,
   "assessmentAttention": 2,
   "esmRequiredVMs": 10,
-  "totalSecurity": 1296.0,
+  "totalSecurity": 1281.0,
   "totalCritical": 0.0,
-  "totalPendingPatches": 1282.0,
-  "monthlyAzureCost": 1772.19,
+  "totalPendingPatches": 1266.0,
+  "monthlyAzureCost": 1796.29,
   "monthlyAzureCostCurrency": "USD",
-  "monthlyAzureCostDisplay": "USD 1,772.19",
+  "monthlyAzureCostDisplay": "USD 1,796.29",
   "monthlyAzureCostScope": "MonthToDate ActualCost PreTaxCost across configured subscriptions",
   "monthlyAzureCostSubscriptions": [
     {
       "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
-      "cost": 98.2658187202918,
+      "cost": 99.6138414945854,
       "currency": "USD"
     },
     {
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "cost": 1673.92305727484,
+      "cost": 1696.67407455031,
       "currency": "USD"
     }
   ],
   "monthlyAzureCostWarnings": [],
   "operations": {
-    "generatedAt": "2026-12-28T21:53:01Z",
+    "generatedAt": "2026-12-29T07:47:27Z",
     "automation": {
       "accounts": 1,
       "publishedRunbooks": 9,
@@ -58,24 +58,24 @@
           "name": "Patch-GP-VMs-Batch1",
           "state": "Published",
           "lastStatus": "Failed",
-          "lastStarted": "2026-12-25T03:06:17Z",
-          "lastEnded": "2026-12-25T03:06:17Z"
+          "lastStarted": "2026-12-29T03:07:48Z",
+          "lastEnded": "2026-12-29T03:07:48Z"
         },
         {
           "account": "FR-MAIA-Automation",
           "name": "Patch-GP-VMs-Batch2",
           "state": "Published",
           "lastStatus": "Failed",
-          "lastStarted": "2026-12-28T04:04:41Z",
-          "lastEnded": "2026-12-28T04:04:41Z"
+          "lastStarted": "2026-12-29T04:06:11Z",
+          "lastEnded": "2026-12-29T04:06:11Z"
         },
         {
           "account": "FR-MAIA-Automation",
           "name": "Patch-GP-VMs-Batch3",
           "state": "Published",
           "lastStatus": "Failed",
-          "lastStarted": "2026-12-28T05:32:12Z",
-          "lastEnded": "2026-12-28T05:32:12Z"
+          "lastStarted": "2026-12-29T05:34:57Z",
+          "lastEnded": "2026-12-29T05:34:57Z"
         },
         {
           "account": "FR-MAIA-Automation",
@@ -98,8 +98,8 @@
           "name": "Stop-OpenVPN-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-25T23:02:47Z",
-          "lastEnded": "2026-12-25T23:03:58Z"
+          "lastStarted": "2026-12-28T23:00:51Z",
+          "lastEnded": "2026-12-28T23:01:53Z"
         },
         {
           "account": "FR-MAIA-Automation",
@@ -142,21 +142,21 @@
       "pendingPatches": 300,
       "esmRequired": 239,
       "samplePatches": [
-        "libdbus-1-3",
-        "pollinate",
-        "uuid-runtime",
-        "libfdisk1",
-        "libauthen-sasl-perl",
-        "gnupg-utils"
+        "python-apt-common",
+        "linux-headers-azure",
+        "open-vm-tools",
+        "git",
+        "openssh-sftp-server",
+        "gpg"
       ],
       "sampleClassifications": [
         "[\"Security-ESM\"]",
         "[\"Security\"]"
       ],
-      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/115.core.log",
+      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/116.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T05:28:00Z"
+      "lastModified": "2026-12-29T05:27:37Z"
     },
     {
       "vm": "Webserver-Ar-Dev",
@@ -168,7 +168,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Unknown",
+      "patchMode": "",
       "rebootPending": false,
       "critical": 0,
       "security": 272,
@@ -176,18 +176,18 @@
       "pendingPatches": 272,
       "esmRequired": 272,
       "samplePatches": [
-        "libaccountsservice0",
-        "libctf0",
-        "ncurses-term",
-        "login",
-        "parted",
-        "xz-utils"
+        "libxtst6",
+        "libtinfo6",
+        "g++-9",
+        "libubsan1",
+        "libsasl2-modules",
+        "libc-bin"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/125.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/126.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-27T21:37:45Z"
+      "lastModified": "2026-12-29T03:03:55Z"
     },
     {
       "vm": "snipe-inventario-srv",
@@ -195,7 +195,7 @@
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
       "location": "eastus",
       "osType": "Linux",
-      "powerState": "VM running",
+      "powerState": "VM deallocated",
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
@@ -207,12 +207,12 @@
       "pendingPatches": 223,
       "esmRequired": 223,
       "samplePatches": [
-        "rsync",
-        "libcap2-bin",
-        "libpng16-16",
-        "python3-pyasn1",
-        "sed",
-        "tzdata"
+        "perl-base",
+        "libudev1",
+        "libpam0g",
+        "nano",
+        "util-linux",
+        "libpython3.8"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/30.core.log",
@@ -230,7 +230,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Unknown",
+      "patchMode": "",
       "rebootPending": false,
       "critical": 0,
       "security": 211,
@@ -238,18 +238,18 @@
       "pendingPatches": 211,
       "esmRequired": 211,
       "samplePatches": [
-        "python3-oauthlib",
-        "sed",
-        "systemd-sysv",
-        "libcap2-bin",
-        "libblockdev2",
-        "libuuid1"
+        "cloud-init",
+        "libnghttp2-14",
+        "libpackagekit-glib2-18",
+        "diffutils",
+        "libdbus-1-3",
+        "pollinate"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/124.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/125.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T08:43:12Z"
+      "lastModified": "2026-12-29T02:55:52Z"
     },
     {
       "vm": "FGARGv2",
@@ -261,7 +261,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Unknown",
+      "patchMode": "",
       "rebootPending": false,
       "critical": 0,
       "security": 206,
@@ -269,52 +269,18 @@
       "pendingPatches": 206,
       "esmRequired": 206,
       "samplePatches": [
-        "gpg",
-        "gnupg-utils",
-        "jq",
-        "python-apt-common",
-        "python3.8",
-        "libpython3.8"
+        "libsodium23",
+        "sosreport",
+        "libnss-systemd",
+        "libaccountsservice0",
+        "python3-apt",
+        "gpgconf"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/567.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/568.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T08:15:14Z"
-    },
-    {
-      "vm": "salvemoslosglaciares-srv",
-      "resourceGroup": "salvemoslosglaciares.org_camp",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Linux",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Pending",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 20,
-      "other": 0,
-      "pendingPatches": 20,
-      "esmRequired": 11,
-      "samplePatches": [
-        "libnode-dev",
-        "python3-pip",
-        "node-tough-cookie",
-        "node-tar",
-        "nodejs",
-        "node-form-data"
-      ],
-      "sampleClassifications": [
-        "[\"Security-ESM\"]",
-        "[\"Security\"]"
-      ],
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/590.core.log",
-      "hasError": true,
-      "health": "assessment_warning",
-      "lastModified": "2026-12-28T15:58:35Z"
+      "lastModified": "2026-12-29T02:57:20Z"
     },
     {
       "vm": "migracion-hubspotmagma-srv",
@@ -326,7 +292,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Pending",
+      "patchMode": "Ready",
       "rebootPending": false,
       "critical": 0,
       "security": 11,
@@ -334,18 +300,49 @@
       "pendingPatches": 11,
       "esmRequired": 11,
       "samplePatches": [
-        "libnode-dev",
-        "node-lodash-packages",
         "nodejs-doc",
+        "libnode-dev",
         "python3-pip",
         "node-tough-cookie",
-        "node-tar"
+        "node-tar",
+        "nodejs"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/559.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/561.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T03:26:03Z"
+      "lastModified": "2026-12-29T07:07:43Z"
+    },
+    {
+      "vm": "salvemoslosglaciares-srv",
+      "resourceGroup": "salvemoslosglaciares.org_camp",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Linux",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Ready",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 11,
+      "other": 0,
+      "pendingPatches": 11,
+      "esmRequired": 11,
+      "samplePatches": [
+        "libnode72",
+        "libnode-dev",
+        "python3-pip",
+        "node-tough-cookie",
+        "node-tar",
+        "nodejs"
+      ],
+      "sampleClassifications": "[\"Security-ESM\"]",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/591.core.log",
+      "hasError": true,
+      "health": "assessment_warning",
+      "lastModified": "2026-12-29T03:59:15Z"
     },
     {
       "vm": "middleware-integracion-prod-srv",
@@ -365,12 +362,12 @@
       "pendingPatches": 17,
       "esmRequired": 0,
       "samplePatches": [
+        "libk5crypto3",
         "liberror-perl",
-        "linux-azure",
-        "linux-tools-azure",
-        "linux-headers-azure",
-        "linux-cloud-tools-azure",
-        "linux-cloud-tools-common"
+        "sudo",
+        "libc-bin",
+        "linux-image-azure",
+        "linux-tools-common"
       ],
       "sampleClassifications": [
         "[\"Security\"]",
@@ -380,37 +377,6 @@
       "hasError": false,
       "health": "updates_pending",
       "lastModified": "2026-12-28T13:39:24Z"
-    },
-    {
-      "vm": "greenpos-colombia-srv",
-      "resourceGroup": "greenpos_colombia",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Linux",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Pending",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 6,
-      "other": 0,
-      "pendingPatches": 6,
-      "esmRequired": 0,
-      "samplePatches": [
-        "sudo",
-        "vim-runtime",
-        "vim-tiny",
-        "vim-common",
-        "xxd",
-        "vim"
-      ],
-      "sampleClassifications": "[\"Security\"]",
-      "error": "0 error/s reported.",
-      "hasError": false,
-      "health": "updates_pending",
-      "lastModified": "2026-12-28T14:55:37Z"
     },
     {
       "vm": "middleware-integracion-srv",
@@ -430,16 +396,16 @@
       "pendingPatches": 11,
       "esmRequired": 0,
       "samplePatches": [
-        "libexpat1",
-        "locales",
-        "libc-bin",
-        "linux-image-azure",
-        "linux-tools-common",
-        "linux-cloud-tools-common"
+        "linux-azure",
+        "linux-tools-azure",
+        "linux-headers-azure",
+        "linux-cloud-tools-azure",
+        "linux-cloud-tools-common",
+        "linux-tools-common"
       ],
       "sampleClassifications": [
-        "[\"Security\"]",
-        "[\"Other\"]"
+        "[\"Other\"]",
+        "[\"Security\"]"
       ],
       "error": "0 error/s reported.",
       "hasError": false,
@@ -464,14 +430,14 @@
       "pendingPatches": 2,
       "esmRequired": 2,
       "samplePatches": [
-        "python3-pip-whl",
-        "python3-pip"
+        "python3-pip",
+        "python3-pip-whl"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/538.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/539.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T04:54:44Z"
+      "lastModified": "2026-12-29T04:53:56Z"
     },
     {
       "vm": "Monitores-Grafana-srv",
@@ -483,7 +449,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Pending",
+      "patchMode": "Ready",
       "rebootPending": false,
       "critical": 0,
       "security": 1,
@@ -492,10 +458,10 @@
       "esmRequired": 1,
       "samplePatches": "prometheus-blackbox-exporter",
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/1031.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/1032.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-27T19:31:01Z"
+      "lastModified": "2026-12-29T02:59:55Z"
     },
     {
       "vm": "snipeit-prod-srv",
@@ -516,34 +482,10 @@
       "esmRequired": 1,
       "samplePatches": "caddy",
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/82.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/83.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-28T05:01:07Z"
-    },
-    {
-      "vm": "ADDI-2024-srv",
-      "resourceGroup": "addi-server",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Windows",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Unknown",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 0,
-      "other": 0,
-      "pendingPatches": 1,
-      "esmRequired": 0,
-      "samplePatches": "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.467.206.0) - Current Channel (Broad)",
-      "sampleClassifications": "[\"Definition\"]",
-      "error": "0 error/s reported",
-      "hasError": false,
-      "health": "updates_pending",
-      "lastModified": "2026-12-28T02:51:45Z"
+      "lastModified": "2026-12-29T05:01:11Z"
     },
     {
       "vm": "devapp-greenpeace-cl-srv",
@@ -555,7 +497,7 @@
       "assessmentStatus": "Failed",
       "readiness": "UnableToDetermine",
       "assessmentMode": "Ready",
-      "patchMode": "Unknown",
+      "patchMode": "",
       "rebootPending": false,
       "critical": 0,
       "security": 0,
@@ -564,10 +506,10 @@
       "esmRequired": 0,
       "samplePatches": null,
       "sampleClassifications": null,
-      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/185.core.log",
+      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/186.core.log",
       "hasError": true,
       "health": "assessment_attention",
-      "lastModified": "2026-12-28T15:10:49Z"
+      "lastModified": "2026-12-29T04:05:15Z"
     },
     {
       "vm": "UniFi-Controller-VM",
@@ -588,10 +530,34 @@
       "esmRequired": 0,
       "samplePatches": null,
       "sampleClassifications": null,
-      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/289.core.log",
+      "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/290.core.log",
       "hasError": true,
       "health": "assessment_attention",
-      "lastModified": "2026-12-25T03:00:54Z"
+      "lastModified": "2026-12-29T03:01:38Z"
+    },
+    {
+      "vm": "ADDI-2024-srv",
+      "resourceGroup": "addi-server",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Windows",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 0,
+      "other": 0,
+      "pendingPatches": 0,
+      "esmRequired": 0,
+      "samplePatches": null,
+      "sampleClassifications": null,
+      "error": "0 error/s reported",
+      "hasError": false,
+      "health": "ok",
+      "lastModified": "2026-12-29T02:54:19Z"
     },
     {
       "vm": "datagpfr",
@@ -615,7 +581,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T03:51:52Z"
+      "lastModified": "2026-12-29T03:52:21Z"
     },
     {
       "vm": "Dominga-HDD-VM",
@@ -639,7 +605,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T05:31:32Z"
+      "lastModified": "2026-12-29T05:34:03Z"
     },
     {
       "vm": "FGARG-v2-2024",
@@ -663,7 +629,31 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T04:57:17Z"
+      "lastModified": "2026-12-29T07:28:11Z"
+    },
+    {
+      "vm": "greenpos-colombia-srv",
+      "resourceGroup": "greenpos_colombia",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Linux",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Ready",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 0,
+      "other": 0,
+      "pendingPatches": 0,
+      "esmRequired": 0,
+      "samplePatches": null,
+      "sampleClassifications": null,
+      "error": "0 error/s reported.",
+      "hasError": false,
+      "health": "ok",
+      "lastModified": "2026-12-29T03:54:34Z"
     },
     {
       "vm": "middleware-gui-srv",
@@ -687,7 +677,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T03:56:17Z"
+      "lastModified": "2026-12-29T03:56:51Z"
     },
     {
       "vm": "middleware-staging",
@@ -711,7 +701,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T04:59:19Z"
+      "lastModified": "2026-12-29T04:59:07Z"
     },
     {
       "vm": "netskope-publisher",
@@ -735,7 +725,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "ok",
-      "lastModified": "2026-12-28T04:00:57Z"
+      "lastModified": "2026-12-29T04:01:54Z"
     }
   ]
 }
