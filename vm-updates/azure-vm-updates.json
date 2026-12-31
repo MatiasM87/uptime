@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2026-12-31T07:31:28Z",
+  "generatedAt": "2026-12-31T19:21:01Z",
   "source": "Azure Resource Graph patchassessmentresources",
   "totalVMsWithAssessment": 22,
-  "ok": 8,
-  "updatesPending": 2,
+  "ok": 6,
+  "updatesPending": 4,
   "rebootPending": 0,
   "assessmentWarnings": 12,
   "assessmentAttention": 2,
   "esmRequiredVMs": 10,
-  "totalSecurity": 1339.0,
+  "totalSecurity": 1347.0,
   "totalCritical": 0.0,
-  "totalPendingPatches": 1315.0,
-  "monthlyAzureCost": 1907.44,
+  "totalPendingPatches": 1324.0,
+  "monthlyAzureCost": 1937.04,
   "monthlyAzureCostCurrency": "USD",
-  "monthlyAzureCostDisplay": "USD 1,907.44",
+  "monthlyAzureCostDisplay": "USD 1,937.04",
   "monthlyAzureCostScope": "MonthToDate ActualCost PreTaxCost across configured subscriptions",
   "monthlyAzureCostSubscriptions": [
     {
       "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
-      "cost": 105.919578647383,
+      "cost": 107.682983476471,
       "currency": "USD"
     },
     {
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "cost": 1801.52445448646,
+      "cost": 1829.35905221994,
       "currency": "USD"
     }
   ],
   "monthlyAzureCostWarnings": [],
   "operations": {
-    "generatedAt": "2026-12-31T07:31:10Z",
+    "generatedAt": "2026-12-31T19:20:43Z",
     "automation": {
       "accounts": 1,
       "publishedRunbooks": 9,
@@ -82,16 +82,16 @@
           "name": "Start-OpenVPN-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-30T12:01:16Z",
-          "lastEnded": "2026-12-30T12:04:03Z"
+          "lastStarted": "2026-12-31T12:00:53Z",
+          "lastEnded": "2026-12-31T12:04:11Z"
         },
         {
           "account": "FR-MAIA-Automation",
           "name": "Start-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-30T12:00:57Z",
-          "lastEnded": "2026-12-30T12:01:25Z"
+          "lastStarted": "2026-12-31T12:00:58Z",
+          "lastEnded": "2026-12-31T12:01:22Z"
         },
         {
           "account": "FR-MAIA-Automation",
@@ -142,12 +142,12 @@
       "pendingPatches": 300,
       "esmRequired": 239,
       "samplePatches": [
-        "libwbclient0",
-        "libctf-nobfd0",
-        "ntfs-3g",
-        "libpython3.8-minimal",
-        "libc6-dev",
-        "libssh-4"
+        "curl",
+        "libdpkg-perl",
+        "klibc-utils",
+        "cryptsetup",
+        "patch",
+        "libhtml-parser-perl"
       ],
       "sampleClassifications": [
         "[\"Security-ESM\"]",
@@ -176,12 +176,12 @@
       "pendingPatches": 277,
       "esmRequired": 277,
       "samplePatches": [
-        "rsyslog",
-        "git-man",
-        "libssh-4",
-        "libc6-dev",
-        "libpython3.8-minimal",
-        "ntfs-3g"
+        "libdpkg-perl",
+        "libxrender1",
+        "linux-tools-azure",
+        "libkrb5support0",
+        "libxi6",
+        "libxtst6"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/128.core.log",
@@ -195,7 +195,7 @@
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
       "location": "eastus",
       "osType": "Linux",
-      "powerState": "VM deallocated",
+      "powerState": "VM running",
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
@@ -207,18 +207,18 @@
       "pendingPatches": 228,
       "esmRequired": 228,
       "samplePatches": [
-        "dbus",
-        "libparted2",
-        "libgd3",
-        "libpolkit-gobject-1-0",
-        "libpng16-16",
+        "pollinate",
+        "libx11-data",
+        "apt-utils",
+        "openssh-server",
+        "libpam-modules-bin",
         "xxd"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/30.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-30T10:32:31Z"
+      "lastModified": "2026-12-31T10:33:29Z"
     },
     {
       "vm": "Greenpos-Chile-srv",
@@ -230,7 +230,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "",
+      "patchMode": "Unknown",
       "rebootPending": false,
       "critical": 0,
       "security": 216,
@@ -238,18 +238,18 @@
       "pendingPatches": 216,
       "esmRequired": 216,
       "samplePatches": [
-        "libtalloc2",
-        "krb5-locales",
-        "sg3-utils-udev",
-        "dirmngr",
-        "mount",
-        "libperl5.30"
+        "libpng16-16",
+        "tar",
+        "systemd-sysv",
+        "libcap2-bin",
+        "libblockdev2",
+        "libuuid1"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/127.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-31T02:54:27Z"
+      "lastModified": "2026-12-31T14:00:14Z"
     },
     {
       "vm": "FGARGv2",
@@ -269,12 +269,12 @@
       "pendingPatches": 211,
       "esmRequired": 211,
       "samplePatches": [
-        "gnupg-l10n",
-        "libssh-4",
-        "libpython3.8-minimal",
-        "ntfs-3g",
-        "libwbclient0",
-        "git-man"
+        "libkmod2",
+        "linux-azure",
+        "libasound2-data",
+        "libmount1",
+        "snapd",
+        "libpam-cap"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/570.core.log",
@@ -300,12 +300,12 @@
       "pendingPatches": 31,
       "esmRequired": 0,
       "samplePatches": [
-        "linux-cloud-tools-common",
-        "vim-runtime",
-        "liberror-perl",
-        "cryptsetup",
-        "sudo",
-        "libc-bin"
+        "libcurl4",
+        "linux-tools-common",
+        "libgssapi-krb5-2",
+        "libcurl3-gnutls",
+        "cryptsetup-bin",
+        "vim"
       ],
       "sampleClassifications": [
         "[\"Security\"]",
@@ -329,16 +329,16 @@
       "patchMode": "Pending",
       "rebootPending": false,
       "critical": 0,
-      "security": 21,
+      "security": 23,
       "other": 5,
-      "pendingPatches": 26,
+      "pendingPatches": 28,
       "esmRequired": 0,
       "samplePatches": [
-        "locales",
-        "libc6",
-        "vim-common",
-        "libexpat1",
-        "xxd",
+        "libcurl4",
+        "linux-tools-common",
+        "libcurl3-gnutls",
+        "cryptsetup-bin",
+        "libtirpc-common",
         "vim"
       ],
       "sampleClassifications": [
@@ -348,7 +348,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
-      "lastModified": "2026-12-30T18:45:26Z"
+      "lastModified": "2026-12-31T16:51:26Z"
     },
     {
       "vm": "migracion-hubspotmagma-srv",
@@ -360,26 +360,29 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Ready",
+      "patchMode": "Pending",
       "rebootPending": false,
       "critical": 0,
-      "security": 11,
+      "security": 14,
       "other": 0,
-      "pendingPatches": 11,
+      "pendingPatches": 14,
       "esmRequired": 11,
       "samplePatches": [
         "python3-pip-whl",
-        "libnode72",
+        "libtirpc-common",
+        "libtirpc-dev",
+        "libtirpc3",
         "node-lodash-packages",
-        "nodejs-doc",
-        "libnode-dev",
-        "python3-pip"
+        "libnode72"
       ],
-      "sampleClassifications": "[\"Security-ESM\"]",
+      "sampleClassifications": [
+        "[\"Security-ESM\"]",
+        "[\"Security\"]"
+      ],
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/563.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-31T03:04:43Z"
+      "lastModified": "2026-12-31T14:07:31Z"
     },
     {
       "vm": "salvemoslosglaciares-srv",
@@ -399,11 +402,11 @@
       "pendingPatches": 11,
       "esmRequired": 11,
       "samplePatches": [
-        "node-lodash-packages",
-        "libnode72",
-        "python3-pip-whl",
-        "node-ip",
-        "node-form-data",
+        "nodejs-doc",
+        "libnode-dev",
+        "python3-pip",
+        "node-tough-cookie",
+        "node-tar",
         "nodejs"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
@@ -411,6 +414,34 @@
       "hasError": true,
       "health": "assessment_warning",
       "lastModified": "2026-12-31T04:03:47Z"
+    },
+    {
+      "vm": "Dominga-HDD-VM",
+      "resourceGroup": "camp-dominga",
+      "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
+      "location": "brazilsouth",
+      "osType": "Linux",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Pending",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 3,
+      "other": 0,
+      "pendingPatches": 3,
+      "esmRequired": 0,
+      "samplePatches": [
+        "libtirpc-common",
+        "libtirpc3",
+        "libtirpc-dev"
+      ],
+      "sampleClassifications": "[\"Security\"]",
+      "error": "0 error/s reported.",
+      "hasError": false,
+      "health": "updates_pending",
+      "lastModified": "2026-12-31T17:28:20Z"
     },
     {
       "vm": "forms-magma-api-srv",
@@ -488,6 +519,30 @@
       "lastModified": "2026-12-31T04:59:26Z"
     },
     {
+      "vm": "ADDI-2024-srv",
+      "resourceGroup": "addi-server",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Windows",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Unknown",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 0,
+      "other": 0,
+      "pendingPatches": 1,
+      "esmRequired": 0,
+      "samplePatches": "Security Intelligence Update for Microsoft Defender Antivirus - KB2267602 (Version 1.469.56.0) - Current Channel (Broad)",
+      "sampleClassifications": "[\"Definition\"]",
+      "error": "0 error/s reported",
+      "hasError": false,
+      "health": "updates_pending",
+      "lastModified": "2026-12-31T14:52:02Z"
+    },
+    {
       "vm": "devapp-greenpeace-cl-srv",
       "resourceGroup": "websrv-dev-app-greenpeace-cl",
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
@@ -536,30 +591,6 @@
       "lastModified": "2026-12-31T02:59:34Z"
     },
     {
-      "vm": "ADDI-2024-srv",
-      "resourceGroup": "addi-server",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Windows",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 0,
-      "other": 0,
-      "pendingPatches": 0,
-      "esmRequired": 0,
-      "samplePatches": null,
-      "sampleClassifications": null,
-      "error": "0 error/s reported",
-      "hasError": false,
-      "health": "ok",
-      "lastModified": "2026-12-31T02:52:58Z"
-    },
-    {
       "vm": "datagpfr",
       "resourceGroup": "datagpfr_group",
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
@@ -582,30 +613,6 @@
       "hasError": false,
       "health": "ok",
       "lastModified": "2026-12-31T03:57:09Z"
-    },
-    {
-      "vm": "Dominga-HDD-VM",
-      "resourceGroup": "camp-dominga",
-      "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
-      "location": "brazilsouth",
-      "osType": "Linux",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Ready",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 0,
-      "other": 0,
-      "pendingPatches": 0,
-      "esmRequired": 0,
-      "samplePatches": null,
-      "sampleClassifications": null,
-      "error": "0 error/s reported.",
-      "hasError": false,
-      "health": "ok",
-      "lastModified": "2026-12-31T05:29:10Z"
     },
     {
       "vm": "FGARG-v2-2024",
