@@ -1,35 +1,35 @@
 {
-  "generatedAt": "2027-01-01T07:45:48Z",
+  "generatedAt": "2027-01-01T19:18:35Z",
   "source": "Azure Resource Graph patchassessmentresources",
   "totalVMsWithAssessment": 22,
-  "ok": 5,
-  "updatesPending": 5,
+  "ok": 4,
+  "updatesPending": 6,
   "rebootPending": 0,
   "assessmentWarnings": 12,
   "assessmentAttention": 2,
   "esmRequiredVMs": 10,
-  "totalSecurity": 1356.0,
+  "totalSecurity": 1358.0,
   "totalCritical": 0.0,
-  "totalPendingPatches": 1332.0,
-  "monthlyAzureCost": 0.0,
-  "monthlyAzureCostCurrency": "",
-  "monthlyAzureCostDisplay": "",
+  "totalPendingPatches": 1334.0,
+  "monthlyAzureCost": 31.62,
+  "monthlyAzureCostCurrency": "USD",
+  "monthlyAzureCostDisplay": "USD 31.62",
   "monthlyAzureCostScope": "MonthToDate ActualCost PreTaxCost across configured subscriptions",
   "monthlyAzureCostSubscriptions": [
     {
       "subscriptionId": "70b01afc-3cbb-4bfc-89ff-a30126b8daaa",
-      "cost": 0.0,
-      "currency": ""
+      "cost": 1.92433621140432,
+      "currency": "USD"
     },
     {
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "cost": 0.0,
-      "currency": ""
+      "cost": 29.693829022553,
+      "currency": "USD"
     }
   ],
   "monthlyAzureCostWarnings": [],
   "operations": {
-    "generatedAt": "2027-01-01T07:45:09Z",
+    "generatedAt": "2027-01-01T19:18:15Z",
     "automation": {
       "accounts": 1,
       "publishedRunbooks": 9,
@@ -82,16 +82,16 @@
           "name": "Start-OpenVPN-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-31T12:00:53Z",
-          "lastEnded": "2026-12-31T12:04:11Z"
+          "lastStarted": "2027-01-01T12:01:18Z",
+          "lastEnded": "2027-01-01T12:03:38Z"
         },
         {
           "account": "FR-MAIA-Automation",
           "name": "Start-VM",
           "state": "Published",
           "lastStatus": "Completed",
-          "lastStarted": "2026-12-31T12:00:58Z",
-          "lastEnded": "2026-12-31T12:01:22Z"
+          "lastStarted": "2027-01-01T12:00:51Z",
+          "lastEnded": "2027-01-01T12:01:26Z"
         },
         {
           "account": "FR-MAIA-Automation",
@@ -142,12 +142,12 @@
       "pendingPatches": 300,
       "esmRequired": 239,
       "samplePatches": [
-        "gcc-9",
-        "libglib2.0-bin",
-        "vim-runtime",
-        "libpcre2-8-0",
-        "gpgv",
-        "vim"
+        "libgnutls30",
+        "libnss3",
+        "libpcap0.8",
+        "libudisks2-0",
+        "ca-certificates",
+        "python3-oauthlib"
       ],
       "sampleClassifications": [
         "[\"Security-ESM\"]",
@@ -176,12 +176,12 @@
       "pendingPatches": 277,
       "esmRequired": 277,
       "samplePatches": [
-        "libgl1-mesa-dri",
-        "libgstreamer1.0-0",
-        "gpg-agent",
-        "libhtml-parser-perl",
-        "patch",
-        "cryptsetup"
+        "python3-openssl",
+        "systemd",
+        "libgomp1",
+        "libsmartcols1",
+        "login",
+        "libnginx-mod-mail"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/129.core.log",
@@ -195,7 +195,7 @@
       "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
       "location": "eastus",
       "osType": "Linux",
-      "powerState": "VM deallocated",
+      "powerState": "VM running",
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
@@ -207,18 +207,18 @@
       "pendingPatches": 228,
       "esmRequired": 228,
       "samplePatches": [
-        "libudisks2-0",
-        "gpgconf",
-        "php7.4-readline",
-        "xz-utils",
-        "parted",
-        "ncurses-term"
+        "gdisk",
+        "libpng16-16",
+        "python3-pyasn1",
+        "tzdata",
+        "gpgsm",
+        "libxslt1.1"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/30.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-31T10:33:29Z"
+      "lastModified": "2027-01-01T10:32:08Z"
     },
     {
       "vm": "Greenpos-Chile-srv",
@@ -238,12 +238,12 @@
       "pendingPatches": 216,
       "esmRequired": 216,
       "samplePatches": [
-        "libcap2",
-        "python3.8-minimal",
-        "tar",
-        "systemd-sysv",
-        "libcap2-bin",
-        "libblockdev2"
+        "openssh-sftp-server",
+        "gpg",
+        "libblockdev-crypto2",
+        "gawk",
+        "libpolkit-agent-1-0",
+        "libk5crypto3"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/128.core.log",
@@ -261,7 +261,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "",
+      "patchMode": "Unknown",
       "rebootPending": false,
       "critical": 0,
       "security": 211,
@@ -269,18 +269,18 @@
       "pendingPatches": 211,
       "esmRequired": 211,
       "samplePatches": [
-        "python3-apt",
-        "gpgconf",
-        "libcurl3-gnutls",
+        "libncurses6",
         "bind9-libs",
-        "cryptsetup-run",
-        "libblockdev-loop2"
+        "libcurl3-gnutls",
+        "gpgconf",
+        "python3-apt",
+        "libaccountsservice0"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/571.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2027-01-01T02:56:47Z"
+      "lastModified": "2027-01-01T13:59:59Z"
     },
     {
       "vm": "middleware-integracion-prod-srv",
@@ -300,16 +300,16 @@
       "pendingPatches": 33,
       "esmRequired": 0,
       "samplePatches": [
+        "libcurl4",
+        "linux-azure",
+        "linux-tools-azure",
         "linux-headers-azure",
         "linux-cloud-tools-azure",
-        "linux-image-azure",
-        "libtirpc3",
-        "curl",
-        "libc-bin"
+        "linux-image-azure"
       ],
       "sampleClassifications": [
-        "[\"Other\"]",
-        "[\"Security\"]"
+        "[\"Security\"]",
+        "[\"Other\"]"
       ],
       "error": "0 error/s reported.",
       "hasError": false,
@@ -326,7 +326,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Pending",
+      "patchMode": "Ready",
       "rebootPending": false,
       "critical": 0,
       "security": 23,
@@ -335,11 +335,11 @@
       "esmRequired": 0,
       "samplePatches": [
         "linux-azure",
-        "linux-tools-azure",
-        "linux-headers-azure",
-        "linux-cloud-tools-azure",
+        "vim-common",
+        "libtirpc3",
         "linux-image-azure",
-        "libtirpc3"
+        "linux-cloud-tools-azure",
+        "linux-tools-azure"
       ],
       "sampleClassifications": [
         "[\"Other\"]",
@@ -348,7 +348,7 @@
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
-      "lastModified": "2026-12-31T16:51:26Z"
+      "lastModified": "2027-01-01T09:28:29Z"
     },
     {
       "vm": "salvemoslosglaciares-srv",
@@ -360,7 +360,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Pending",
+      "patchMode": "Ready",
       "rebootPending": false,
       "critical": 0,
       "security": 14,
@@ -368,21 +368,21 @@
       "pendingPatches": 14,
       "esmRequired": 11,
       "samplePatches": [
-        "python3-pip-whl",
+        "node-lodash-packages",
+        "libtirpc-dev",
+        "libnode72",
         "node-ip",
-        "node-form-data",
-        "nodejs",
-        "node-tar",
-        "node-tough-cookie"
+        "python3-pip-whl",
+        "libtirpc3"
       ],
       "sampleClassifications": [
         "[\"Security-ESM\"]",
         "[\"Security\"]"
       ],
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/594.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/595.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2027-01-01T03:04:19Z"
+      "lastModified": "2027-01-01T11:28:10Z"
     },
     {
       "vm": "migracion-hubspotmagma-srv",
@@ -402,12 +402,12 @@
       "pendingPatches": 11,
       "esmRequired": 11,
       "samplePatches": [
-        "node-lodash-packages",
         "nodejs-doc",
         "libnode-dev",
         "python3-pip",
         "node-tough-cookie",
-        "node-tar"
+        "node-tar",
+        "nodejs"
       ],
       "sampleClassifications": "[\"Security-ESM\"]",
       "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/565.core.log",
@@ -425,7 +425,7 @@
       "assessmentStatus": "Succeeded",
       "readiness": "Supported",
       "assessmentMode": "Ready",
-      "patchMode": "Pending",
+      "patchMode": "Ready",
       "rebootPending": false,
       "critical": 0,
       "security": 5,
@@ -433,20 +433,20 @@
       "pendingPatches": 5,
       "esmRequired": 2,
       "samplePatches": [
-        "libtirpc-common",
-        "libtirpc3",
-        "libtirpc-dev",
         "python3-pip-whl",
+        "libtirpc-dev",
+        "libtirpc3",
+        "libtirpc-common",
         "python3-pip"
       ],
       "sampleClassifications": [
-        "[\"Security\"]",
-        "[\"Security-ESM\"]"
+        "[\"Security-ESM\"]",
+        "[\"Security\"]"
       ],
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/542.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/543.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2026-12-31T16:52:34Z"
+      "lastModified": "2027-01-01T08:28:15Z"
     },
     {
       "vm": "Dominga-HDD-VM",
@@ -466,15 +466,15 @@
       "pendingPatches": 3,
       "esmRequired": 0,
       "samplePatches": [
+        "libtirpc-dev",
         "libtirpc-common",
-        "libtirpc3",
-        "libtirpc-dev"
+        "libtirpc3"
       ],
       "sampleClassifications": "[\"Security\"]",
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
-      "lastModified": "2026-12-31T17:28:20Z"
+      "lastModified": "2027-01-01T04:28:29Z"
     },
     {
       "vm": "FGARG-v2-2024",
@@ -521,14 +521,41 @@
       "pendingPatches": 2,
       "esmRequired": 0,
       "samplePatches": [
-        "libtirpc3",
-        "libtirpc-common"
+        "libtirpc-common",
+        "libtirpc3"
       ],
       "sampleClassifications": "[\"Security\"]",
       "error": "0 error/s reported.",
       "hasError": false,
       "health": "updates_pending",
       "lastModified": "2027-01-01T02:04:31Z"
+    },
+    {
+      "vm": "middleware-gui-srv",
+      "resourceGroup": "middleware_integracion",
+      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
+      "location": "eastus",
+      "osType": "Linux",
+      "powerState": "VM running",
+      "assessmentStatus": "Succeeded",
+      "readiness": "Supported",
+      "assessmentMode": "Ready",
+      "patchMode": "Ready",
+      "rebootPending": false,
+      "critical": 0,
+      "security": 2,
+      "other": 0,
+      "pendingPatches": 2,
+      "esmRequired": 0,
+      "samplePatches": [
+        "libtirpc-common",
+        "libtirpc3"
+      ],
+      "sampleClassifications": "[\"Security\"]",
+      "error": "0 error/s reported.",
+      "hasError": false,
+      "health": "updates_pending",
+      "lastModified": "2027-01-01T10:28:05Z"
     },
     {
       "vm": "Monitores-Grafana-srv",
@@ -549,10 +576,10 @@
       "esmRequired": 1,
       "samplePatches": "prometheus-blackbox-exporter",
       "sampleClassifications": "[\"Security-ESM\"]",
-      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/1036.core.log",
+      "error": "1 error/s reported. The latest 1 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/1037.core.log",
       "hasError": true,
       "health": "assessment_warning",
-      "lastModified": "2027-01-01T02:59:09Z"
+      "lastModified": "2027-01-01T10:28:02Z"
     },
     {
       "vm": "snipeit-prod-srv",
@@ -600,7 +627,7 @@
       "error": "2 error/s reported. The latest 2 error/s are shared in detail. To view all errors, review this log file on the machine: /var/log/azure/Microsoft.CPlat.Core.LinuxPatchExtension/188.core.log",
       "hasError": true,
       "health": "assessment_attention",
-      "lastModified": "2026-12-31T15:15:48Z"
+      "lastModified": "2027-01-01T13:29:44Z"
     },
     {
       "vm": "UniFi-Controller-VM",
@@ -673,30 +700,6 @@
       "hasError": false,
       "health": "ok",
       "lastModified": "2026-12-31T03:57:09Z"
-    },
-    {
-      "vm": "middleware-gui-srv",
-      "resourceGroup": "middleware_integracion",
-      "subscriptionId": "ce31d5ca-bfab-4bd4-836d-de818b73f22d",
-      "location": "eastus",
-      "osType": "Linux",
-      "powerState": "VM running",
-      "assessmentStatus": "Succeeded",
-      "readiness": "Supported",
-      "assessmentMode": "Ready",
-      "patchMode": "Ready",
-      "rebootPending": false,
-      "critical": 0,
-      "security": 0,
-      "other": 0,
-      "pendingPatches": 0,
-      "esmRequired": 0,
-      "samplePatches": null,
-      "sampleClassifications": null,
-      "error": "0 error/s reported.",
-      "hasError": false,
-      "health": "ok",
-      "lastModified": "2026-12-31T04:01:48Z"
     },
     {
       "vm": "middleware-staging",
